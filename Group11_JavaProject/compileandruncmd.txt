@@ -1,0 +1,7 @@
+/*
+javac -d bin src/model/*.java
+javac -cp bin -d bin src/service/*.java
+javac --module-path "C:/Users/Bhanu/OneDrive/Desktop/javafx-sdk-25.0.1/lib" --add-modules javafx.controls,javafx.fxml -cp bin -d bin src/ui/*.java src/MainFX.java
+
+java --module-path "C:/Users/Bhanu/OneDrive/Desktop/javafx-sdk-25.0.1/lib" --add-modules javafx.controls,javafx.fxml -cp bin MainFX
+*/

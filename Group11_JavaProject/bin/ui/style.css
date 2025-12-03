@@ -1,0 +1,248 @@
+/* -------------------------------------------------------
+   GLOBAL ROOT
+---------------------------------------------------------*/
+.root {
+    -fx-background-color: linear-gradient(to bottom, #f7f8fa, #eaedf1);
+    -fx-font-family: "Segoe UI", "Roboto", sans-serif;
+    -fx-padding: 20;
+    -fx-spacing: 15;
+}
+
+/* Container Shadow (dashboard, dialogs) */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.18), 18, 0.2, 0, 4);
+}
+
+/* -------------------------------------------------------
+   TITLES & TEXT
+---------------------------------------------------------*/
+.title-text {
+    -fx-font-size: 26px;
+    -fx-text-fill: #2b2d42;
+    -fx-font-weight: 700;
+    -fx-padding: 10 0 20 0;
+}
+
+.section-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2b2d42;
+    -fx-padding: 5 0 10 0;
+}
+
+.label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #2b2d42;
+}
+
+/* Error Label */
+.error-label {
+    -fx-text-fill: #e63946;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/* -------------------------------------------------------
+   BUTTONS
+---------------------------------------------------------*/
+.button {
+    -fx-background-color: #2b3a55;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-background-radius: 8;
+    -fx-padding: 10 20;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 3,0,0,1);
+}
+
+.button:hover {
+    -fx-background-color: #1b2537;
+    -fx-translate-y: -1;
+}
+
+.button:pressed {
+    -fx-background-color: #162033;
+    -fx-translate-y: 0;
+}
+
+/* Danger Buttons */
+.button-danger {
+    -fx-background-color: #d62828;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+}
+
+.button-danger:hover {
+    -fx-background-color: #b71d1d;
+}
+
+.button-danger:pressed {
+    -fx-background-color: #a31212;
+}
+
+/* Outline Button */
+.button-outline {
+    -fx-background-color: transparent;
+    -fx-border-color: #2b3a55;
+    -fx-text-fill: #2b3a55;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.button-outline:hover {
+    -fx-background-color: #e9edf2;
+}
+
+/* Ghost Button */
+.button-ghost {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2b3a55;
+    -fx-padding: 6 10;
+}
+
+/* -------------------------------------------------------
+   INPUT FIELDS (TextField, PasswordField)
+---------------------------------------------------------*/
+.text-field, .password-field {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #c3ccd5;
+    -fx-padding: 10;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #2b3a55;
+    -fx-background-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(43,58,85,0.3), 4, 0.2, 0, 1);
+}
+
+/* -------------------------------------------------------
+   TABLEVIEW STYLING
+---------------------------------------------------------*/
+.table-view {
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #2b3a55;
+    -fx-padding: 0;
+}
+
+.table-view .column-header, 
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 40px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: #e5e7eb;
+    -fx-table-cell-border-color: transparent;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f7f8fb;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #c7d5ea;
+}
+
+/* -------------------------------------------------------
+   TABPANE (Top Navigation)
+---------------------------------------------------------*/
+.tab-pane .tab-header-area {
+    -fx-background-color: #dfe3e7;
+    -fx-padding: 0 0 10 0;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #e9ecef;
+    -fx-padding: 8 22;
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-font-size: 14px;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #ffffff;
+    -fx-font-weight: bold;
+    -fx-border-color: #2b3a55;
+    -fx-border-width: 0 0 3 0;
+}
+
+/* -------------------------------------------------------
+   SIDEBAR (Admin Version)
+---------------------------------------------------------*/
+.sidebar {
+    -fx-background-color: #2b3a55;
+    -fx-padding: 20;
+}
+
+.sidebar-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-padding: 12 15;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: rgba(255,255,255,0.15);
+}
+
+.sidebar-button:pressed {
+    -fx-background-color: rgba(255,255,255,0.25);
+}
+
+/* -------------------------------------------------------
+   DIALOG & POPUPS
+---------------------------------------------------------*/
+.dialog-pane {
+    -fx-background-color: #ffffff;
+    -fx-padding: 20;
+    -fx-background-radius: 8;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: transparent;
+}
+
+.dialog-pane .label {
+    -fx-font-size: 15px;
+}
+
+/* -------------------------------------------------------
+   POS DASHBOARD SPECIALS
+---------------------------------------------------------*/
+.pos-input-row .text-field {
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+}
+
+.pos-checkout-area {
+    -fx-padding: 15 0 0 0;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+.button {
+    -fx-background-color: #23395d;     /* dark navy */
+    -fx-text-fill: white;
+}
+.hbox {
+    -fx-background-color: transparent;
+}

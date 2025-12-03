@@ -1,0 +1,63 @@
+.root {
+    -fx-font-family: "Inter", "Poppins", "Segoe UI", sans-serif;
+    -fx-background-color: linear-gradient(to bottom, #ECEFF4, #F6F7FC);
+}
+
+/* Title */
+.title-text {
+    -fx-font-size: 28px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #1F2D3D;
+    -fx-padding: 0 0 20px 0;
+}
+
+/* Labels */
+.label {
+    -fx-font-size: 15px;
+    -fx-text-fill: #34495E;
+}
+
+/* Input Fields */
+.text-field, .password-field {
+    -fx-background-color: white;
+    -fx-border-color: #C3CCD6;
+    -fx-border-width: 1.3;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8 10;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #2980B9;
+    -fx-effect: dropshadow(gaussian, rgba(52,152,219,0.4), 10, 0.3, 0, 0);
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: linear-gradient(to bottom, #3498DB, #2E86C1);
+    -fx-background-radius: 8;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom, #5DADE2, #3498DB);
+}
+
+.button:pressed {
+    -fx-background-color: #1A5276;
+}
+
+/* Error text */
+.error-label {
+    -fx-text-fill: #E74C3C;
+    -fx-font-size: 14px;
+}
+
+/* VBox spacing */
+.vbox {
+    -fx-spacing: 18;
+}
